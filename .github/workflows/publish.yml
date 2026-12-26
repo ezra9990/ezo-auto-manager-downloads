@@ -1,0 +1,27 @@
+# This file is copied into the public downloads repository with every version (see .github/workflows/build-apps.yml).
+# It runs there, not here: when the app files arrive on the "incoming" branch it publishes them as that
+# repository's latest release, which is where installed apps look for updates. The source code never goes there.
+name: Publish the received version
+
+on:
+  push:
+    branches: [incoming]
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish as the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="$(cat version.txt)"
+          if ! [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then echo "::error::No version number was received"; exit 1; fi
+          rm version.txt
+          gh release create "v${version}" ./* --repo "$GITHUB_REPOSITORY" \
+            --title "EZO Business Manager ${version}" --latest \
+            --notes "Installed apps offer this version by themselves. For a first installation, download the file for your device below."
