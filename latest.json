@@ -1,0 +1,11 @@
+{
+  "version": "1.0.21",
+  "notes": "EZO Business Manager 1.0.21",
+  "pub_date": "2027-01-02T04:17:12.435Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMWt1UlBwKzVJaHBpVC9FeDFQcXdyRHBuUmFxZGFqNXkwTDZ3d2N6dHdCaWRzcnFoOXYzRFhhckpNODdyN1JTdWp0UHhRNFEreW9VSGlmTzVOK09UUkRINEkrMGtOcEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYzNDMwCWZpbGU6RVpPIEJ1c2luZXNzIE1hbmFnZXJfMS4wLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMjEKZzlHdWt3bW9YN3ZqbGx6aUlENmh0SzZjb0ZPUXl0aG5STmpNVk45TElZT1g5MkgyOUZXSGl6MlAxYjQ0MmcvTEtKQ2wwMkR6UHZkS0xtNWJ3cUUvQnc9PQo=",
+      "url": "https://github.com/ezra9990/ezo-auto-manager-downloads/releases/download/v1.0.21/EZO-Business-Manager-1.0.21-setup.exe"
+    }
+  }
+}
